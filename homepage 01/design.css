@@ -22,7 +22,8 @@ body {
   /* justify-content: center; */
   flex-direction: column;
   align-items: center;
-  background: linear-gradient(180deg, #92bde7 0%, #afd3f4 55%, #e6f0f8 100%);
+   background: linear-gradient(180deg, #5288bd 0px, #98c1e3 480px, #ffffff 880px);
+    background-repeat: no-repeat;
 }
 
 .navbar {
@@ -94,26 +95,26 @@ body {
 } */
 
 .hero_content {
-  margin: 10px; /*Centers the entire hero block vertically & horizontally */
+  margin: 10px; 
   display: flex;
-  flex-direction: column; /* Stacks heading on top, button underneath */
-  align-items: center; /* Horizontally centers the button under the text */
-  gap: 20px;/* Clean space between the heading and Download button */
+  flex-direction: column; 
+  align-items: center; 
+  gap: 20px;
   text-align: center;
 }
 
 .first_heading {
-  display: block; /* Fixes the <br> tag so it breaks onto 2 lines */
-  text-align: center; /* Centers both lines of text */
-  margin-top: 20px; /* Centers the heading in the middle of the screen */
-  font-weight: 200; /* Normal weight for regular words */
+  display: block; 
+  text-align: center; 
+  margin-top: 20px; 
+  font-weight: 200; 
   color: rgba(0, 0, 0, 0.55);
-  font-size: 64px; /* Lighter gray so the bold words pop */
+  font-size: 64px; 
 }
 
 .first_heading .highlight {
-  font-weight: 500; /* Makes MOMENTS and IN YOUR bold */
-  color: #000000; /* Solid black */
+  font-weight: 500; 
+  color: #000000; 
   font-size: 68px;
 }
 
@@ -130,9 +131,9 @@ body {
 
 .hero_img {
     width: 800%;
-    max-width: 5000px;    /* Change this number (e.g., 1000px, 1200px, or 100%) to control width */
-    max-height: 650px;    /* Change this number (or use 50vh) to cap the vertical height */
-    object-fit: contain;  /* Keeps the entire image visible without squishing */
+    max-width: 5000px;    
+    max-height: 650px;    
+    object-fit: contain;  
     display: block;
     margin-top: 12px;
     filter: drop-shadow(0px 18px 22px rgba(0, 0, 0, 0.28));
@@ -148,21 +149,142 @@ body {
 .hero_img_wrapper::after {
     content: "";
     position: absolute;
-    bottom: 12px;                                      /* Raises shadow to touch the phone's bottom edge */
-    width: 280px;                                      /* Slightly wider to match the phone's full width */
+    bottom: 12px;
+    width: 280px;                                     
     height: 16px;
     background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.42) 0%, rgba(0, 0, 0, 0) 70%);
-    filter: blur(6px);                                 /* Melts the oval edges smoothly into the background */
+    filter: blur(6px);                                 
     z-index: 0;
     pointer-events: none;
 }
 .hero_img {
     position: relative;
-    z-index: 1;                                        /* Keeps the phone above the floor shadow */
+    z-index: 1;                                        
     width: 100%;
     max-width: 100%;
     height: auto;
     display: block;
     margin-top: 12px;
     filter: drop-shadow(0px 12px 18px rgba(0, 0, 0, 0.30));
+}
+
+.flex_box{
+  width: 100%;
+  max-width: 1140px;
+  margin: 80px auto 100px auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction:column;
+  align-items: center;
+  text-align: center;
+}
+
+.top_button, .bottom_button{
+  background-color: #fff;
+  color: #444;
+  font-size: 16px;
+  font-weight: 500px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 2px solid #e5e7eb;
+  box-shadow:0 2px 6px rgba(0, 0, 0, 0.04); 
+  margin-bottom: 18px;
+  cursor: pointer;
+}
+.bottom_button{
+  margin-top: 70px;
+}
+
+.flex_topheading,
+.flex_bottomheading {
+    font-size: 44px;
+    font-weight: 300;
+    line-height: 1.18;
+    color: #555555;
+}
+
+.flex_topheading .highlight,
+.flex_bottomheading .highlight {
+    font-weight: 600;
+    color: #111111;
+}
+
+.cards_container {
+    width: 100%;
+    margin-top: 48px;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.card {
+    flex: 1;
+    min-height: 360px;
+    padding: 26px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.first_box {
+    background-color: #f3e8ff;
+}
+
+.second_box {
+    background-color: #fef6df;
+}
+
+.third_box {
+    background-color: #e4edfc;
+}
+
+.first_card,
+.second_card,
+.third_card {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.45);
+    border: 3px solid #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    color: #222222;
+}
+
+.firsticon_box,
+.secondicon_box,
+.thirdicon_box {
+    align-self: center;
+    width: 84px;
+    height: 84px;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+}
+
+.first_caption,
+.second_caption,
+.third_caption {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111111;
+    margin-bottom: 8px;
+}
+
+.first_para,
+.second_para,
+.third_para {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #555555;
 }
