@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./Inter/Inter-VariableFont_opsz\,wght.ttf");
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.screen {
+  height: 100vw;
+  width: 100%;
+  background-color: aliceblue;
+  padding: 4px 8px;
+  display: flex;
+  /* justify-content: center; */
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(180deg, #92bde7 0%, #afd3f4 55%, #e6f0f8 100%);
+}
+
+.navbar {
+  /* min-width: 700px;
+    height: 60px; */
+  /* background-color:#fff; */
+  display: flex;
+  justify-content: space-around;
+  /* padding: 6px  16px; */
+  align-items: center;
+  width: 100%;
+  border-radius: 10px;
+  font-weight: 200px;
+  /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); */
+  /* margin-top: 15px; */
+  padding: 15px;
+}
+.logo {
+  display: flex;
+  justify-content: flex-start;
+  padding: 0%;
+  flex: 1;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-around;
+
+  gap: 16px;
+  height: 40px;
+  width: 340px;
+  background-color: black;
+  color: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  align-items: center;
+  font-weight: 80px;
+  font-size: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.login {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.login-btn {
+  color: #000;
+  background-color: #fff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 12px;
+  width: 150px;
+  height: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+/* .first_heading {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin-top: 40px;
+  font-weight: 200;
+} */
+
+.hero_content {
+  margin: 10px; /*Centers the entire hero block vertically & horizontally */
+  display: flex;
+  flex-direction: column; /* Stacks heading on top, button underneath */
+  align-items: center; /* Horizontally centers the button under the text */
+  gap: 20px;/* Clean space between the heading and Download button */
+  text-align: center;
+}
+
+.first_heading {
+  display: block; /* Fixes the <br> tag so it breaks onto 2 lines */
+  text-align: center; /* Centers both lines of text */
+  margin-top: 20px; /* Centers the heading in the middle of the screen */
+  font-weight: 200; /* Normal weight for regular words */
+  color: rgba(0, 0, 0, 0.55);
+  font-size: 64px; /* Lighter gray so the bold words pop */
+}
+
+.first_heading .highlight {
+  font-weight: 500; /* Makes MOMENTS and IN YOUR bold */
+  color: #000000; /* Solid black */
+  font-size: 68px;
+}
+
+.download_now {
+  height: 40px;
+  width: 150px;
+  background-color: #000000;
+  color: #fff;
+  /* border: none; */
+  border-radius: 10px;
+  /* margin-top: 20px; */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.hero_img {
+    width: 800%;
+    max-width: 5000px;    /* Change this number (e.g., 1000px, 1200px, or 100%) to control width */
+    max-height: 650px;    /* Change this number (or use 50vh) to cap the vertical height */
+    object-fit: contain;  /* Keeps the entire image visible without squishing */
+    display: block;
+    margin-top: 12px;
+    filter: drop-shadow(0px 18px 22px rgba(0, 0, 0, 0.28));
+}
+
+.hero_img_wrapper {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.hero_img_wrapper::after {
+    content: "";
+    position: absolute;
+    bottom: 12px;                                      /* Raises shadow to touch the phone's bottom edge */
+    width: 280px;                                      /* Slightly wider to match the phone's full width */
+    height: 16px;
+    background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.42) 0%, rgba(0, 0, 0, 0) 70%);
+    filter: blur(6px);                                 /* Melts the oval edges smoothly into the background */
+    z-index: 0;
+    pointer-events: none;
+}
+.hero_img {
+    position: relative;
+    z-index: 1;                                        /* Keeps the phone above the floor shadow */
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 12px;
+    filter: drop-shadow(0px 12px 18px rgba(0, 0, 0, 0.30));
+}
