@@ -423,14 +423,14 @@ body {
 .blue_icon   { background-color: #e4edfc; }
 
 .caption_text h4 {
-    font-size: 15px;
+    font-size: 13px;
     font-weight: 600;
     color: #111111;
     margin-bottom: 4px;
 }
 
 .caption_text p {
-    font-size: 12px;
+    font-size: 10px;
     line-height: 1.45;
     color: #666666;
 }
@@ -482,3 +482,145 @@ body {
     color: #111111;
 }
 
+.sharing_section{
+  width: 100%;
+  max-width: 1140px;
+  margin-top: 8px;
+  margin:  auto 100px auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-direction: column;
+}
+
+ .testimonial_button{
+  
+  
+  background-color: #fff;
+  color: #444;
+  font-size: 16px;
+  font-weight: 500px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 2px solid #e5e7eb;
+  box-shadow:0 2px 6px rgba(0, 0, 0, 0.04); 
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.section_heading{
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 44px;
+  font-weight: 300;
+  line-height: 1.18;
+  color: #555555;
+}
+
+.section_heading .highlight{
+  color: #000;
+  font-weight: 500;
+}
+
+
+.description_section{
+  
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1140px;
+  margin-top: 60px ;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  flex-direction: row;
+}
+
+.caption_holder{
+height: 150px;
+text-align:left;
+line-height: 1.6;
+width: 90%;
+display: flex;
+flex-direction: column;
+top: -12px;
+flex: 1;
+justify-content: center;
+margin-bottom: 50px;
+
+}
+
+.first_word{
+  font-style: italic;
+  font-size: 68px;
+  margin-top: 0px;
+  margin-bottom: 10px;
+}
+
+.clubber{
+  font-size: 24px;
+  font-weight: 350;
+  margin-top: 0px;
+  margin-bottom: 50px;
+}
+
+.finally_para{
+  color: #666666;
+   margin-top: 0px;
+  margin-bottom: 10px;
+}
+
+
+
+
+
+.photo {
+    height: 300px;
+    width: 300px;
+    position: relative;
+    margin-top: 20px;
+}
+
+.photo img {
+    height: 300px;
+    width: 280px;
+    border-radius: 40px;
+    object-fit: cover;
+    transform: rotate(15deg);
+    position: relative;
+    z-index: 1;
+    border: 4px solid #d4d4d4;
+    
+}
+
+.circle {
+    position: absolute;
+    
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color: #000000;
+    z-index: 2;
+    top: -12px;               
+    left: 170px;
+   border: 4px solid #d4d4d4;
+}
+
+.alex {
+    position: absolute;
+    bottom: -15px;
+    left: -10px;
+    background-color: #000;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 18px;
+    border-radius: 999px;
+    border: 4px solid #d4d4d4;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    z-index: 2;
+    transform: rotate(15deg);
+     left: 50px;
+}
